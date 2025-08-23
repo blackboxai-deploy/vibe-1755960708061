@@ -4,9 +4,9 @@
   "description": "Muscle Legends Gym Management System",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js",
-    "build": "echo 'Build complete'",
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js",
+    "build": "node init && echo 'Build complete'",
     "test": "echo 'No tests specified'"
   },
   "dependencies": {
